@@ -12,7 +12,7 @@ const menuItems = [
   { name: "Resume", id: "summary" },
   { name: "Portfolio", id: "portfolio" },
   // { name: "Testimonial", id: "testimonial" },
-  { name: "Contact", id: "contact-us" },
+  { name: "Contact", id: "contact-us" }
 ];
 
 const Header = () => {
@@ -51,7 +51,7 @@ const Header = () => {
           <div className="w-48 h-48 mx-auto p-2 mt-8 mb-2 bg-gray-900 rounded-full">
             <img
               className="w-full h-full rounded-full"
-              src="images/profile-img-2.jpg"
+              src="images/profile-img.jpg"
               alt="profile"
             />
           </div>
@@ -105,10 +105,9 @@ const Header = () => {
             {menuItems.map((item) => (
               <li
                 key={item.id}
-                className={classNames(
-                  "border-b border-slate-200 text-white",
-                  { "active-nav-item": activeSection === item.id }
-                )}
+                className={classNames("border-b border-slate-200 text-white", {
+                  "active-nav-item": activeSection === item.id
+                })}
               >
                 <a
                   href={`#${item.id}`}
