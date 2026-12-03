@@ -16,18 +16,20 @@ const Card = ({ project, categoryLabel, onClick }) => {
         aria-label={`Open ${project.title}`}
       >
         <img
-          className="w-full aspect-[4/3] object-cover rounded-md"
+          className="w-full aspect-[4/3] object-cover rounded-md transition-transform duration-500
+          group-hover/overlay:scale-105 group-focus-visible/overlay:scale-105"
           src={project.thumbnail}
           alt={project.title}
         />
         <div
-          className="invisible opacity-0 absolute inset-0 bg-slate rounded-md transition-opacity duration-300
+          className="invisible opacity-0 absolute inset-0 bg-black-100/85 rounded-md transition-opacity duration-300
           group-hover/overlay:visible group-hover/overlay:opacity-100 group-hover/overlay:backdrop-blur-xs
           group-focus-visible/overlay:visible group-focus-visible/overlay:opacity-100"
         >
-          <div className="flex justify-center items-center flex-col h-full">
+          <div className="flex justify-center items-center flex-col h-full text-white">
             <p className="text-lg font-medium">{project.title}</p>
-            <span className="text-slate-300">{categoryLabel}</span>
+            <span className="block w-10 my-2 border-b-2 border-green"></span>
+            <span className="text-sm text-green">{categoryLabel}</span>
           </div>
         </div>
       </button>
