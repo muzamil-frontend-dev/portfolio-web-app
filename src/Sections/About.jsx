@@ -2,6 +2,7 @@ import React from "react";
 import CountUp from "react-countup";
 import Heading from "../Components/Heading";
 import Button from "../Components/Button";
+import { profile } from "../data/profile";
 
 const About = () => {
   return (
@@ -29,12 +30,12 @@ const About = () => {
             <ul className="mb-4">
               <li className="py-3 border-b border-slate-400">
                 <span className="font-semibold">Name:</span>&nbsp;&nbsp;
-                <span>Muzamil Hussain</span>
+                <span>{profile.name}</span>
               </li>
               <li className="py-3 border-b border-slate-400">
-                <span className="font-semibold">Emal:</span>&nbsp;&nbsp;
-                <a href="https://" className="text-green">
-                  hmuzamil567@gmail.com
+                <span className="font-semibold">Email:</span>&nbsp;&nbsp;
+                <a href={`mailto:${profile.email}`} className="text-green">
+                  {profile.email}
                 </a>
               </li>
               {/* <li className="py-3 border-b border-slate-400">
@@ -43,38 +44,42 @@ const About = () => {
               </li> */}
               <li className="py-3">
                 <span className="font-semibold">From:</span>&nbsp;&nbsp;
-                <span>Lahore, Pakistan</span>
+                <span>{profile.location}</span>
               </li>
             </ul>
-            <Button className="bg-green hover:bg-green-100">
-              <a href="https://">Download CV</a>
+            <Button
+              href={profile.cvUrl}
+              download={profile.cvFileName}
+              className="bg-green hover:bg-green-100"
+            >
+              Download CV
             </Button>
           </div>
         </section>
-        <ul className="flex flex-row flex-wrap text-center mt-12">
-          <li className="md:border-r md:border-slate-200 py-5 px-3 basis-1/2 md:basis-1/4">
+        <ul className="grid grid-cols-2 md:grid-cols-4 gap-y-4 text-center mt-12">
+          <li className="md:border-r md:border-slate-200 py-5 px-2">
             <p className="text-4xl md:text-5xl lg:text-6xl font-medium leading-snug text-slate-300">
-              <CountUp end={3} duration={2} enableScrollSpy scrollSpyOnce />+
+              <CountUp end={5} duration={2} enableScrollSpy scrollSpyOnce />+
             </p>
-            <span>Work Experience</span>
+            <span className="block text-sm lg:text-base break-words">Work Experience</span>
           </li>
-          <li className="md:border-r md:border-slate-200 py-5 px-3 basis-1/2 md:basis-1/4">
+          <li className="md:border-r md:border-slate-200 py-5 px-2">
             <p className="text-4xl md:text-5xl lg:text-6xl font-medium leading-snug text-slate-300">
               <CountUp end={7} duration={2} enableScrollSpy scrollSpyOnce />
             </p>
-            <span>Recommendations</span>
+            <span className="block text-sm lg:text-base break-words">Recommendations</span>
           </li>
-          <li className="md:border-r md:border-slate-200 py-5 px-3 basis-1/2 md:basis-1/4">
+          <li className="md:border-r md:border-slate-200 py-5 px-2">
             <p className="text-4xl md:text-5xl lg:text-6xl font-medium leading-snug text-slate-300">
               <CountUp end={10} duration={2} enableScrollSpy scrollSpyOnce />+
             </p>
-            <span>Projects Completed</span>
+            <span className="block text-sm lg:text-base break-words">Projects Completed</span>
           </li>
-          <li className="py-5 px-3 basis-1/2 md:basis-1/4">
+          <li className="py-5 px-2">
             <p className="text-4xl md:text-5xl lg:text-6xl font-medium leading-snug text-slate-300">
               <CountUp end={5} duration={2} enableScrollSpy scrollSpyOnce />
             </p>
-            <span>achievements</span>
+            <span className="block text-sm lg:text-base break-words">achievements</span>
           </li>
         </ul>
       </div>
