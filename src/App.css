@@ -2,13 +2,13 @@
   /* Code for Firefox */
   font-weight: 500;
   color: #ffffff;
-  background: #20c997;
+  background: #3b82f6;
 }
 
 ::selection {
   font-weight: 500;
   color: #ffffff;
-  background: #20c997;
+  background: #3b82f6;
 }
 
 .parent-class {
@@ -16,7 +16,7 @@
 }
 
 .active-nav-item {
-  color: #20c997;
+  color: #3b82f6;
   transition: all 0.2s ease;
 }
 
@@ -74,10 +74,10 @@
 
 .owl-dot.active span,
 .owl-dot:hover span {
-  background: #20c997 !important;
+  background: #3b82f6 !important;
 }
 
 .owl-dot.active span::after,
 .owl-dot:hover span::after {
-  border-color: #20c997;
+  border-color: #3b82f6;
 }
