@@ -56,30 +56,30 @@ const About = () => {
             </Button>
           </div>
         </section>
-        <ul className="flex flex-row flex-wrap text-center mt-12">
-          <li className="md:border-r md:border-slate-200 py-5 px-3 basis-1/2 md:basis-1/4">
+        <ul className="grid grid-cols-2 md:grid-cols-4 gap-y-4 text-center mt-12">
+          <li className="md:border-r md:border-slate-200 py-5 px-2">
             <p className="text-4xl md:text-5xl lg:text-6xl font-medium leading-snug text-slate-300">
-              <CountUp end={3} duration={2} enableScrollSpy scrollSpyOnce />+
+              <CountUp end={5} duration={2} enableScrollSpy scrollSpyOnce />+
             </p>
-            <span>Work Experience</span>
+            <span className="block text-sm lg:text-base break-words">Work Experience</span>
           </li>
-          <li className="md:border-r md:border-slate-200 py-5 px-3 basis-1/2 md:basis-1/4">
+          <li className="md:border-r md:border-slate-200 py-5 px-2">
             <p className="text-4xl md:text-5xl lg:text-6xl font-medium leading-snug text-slate-300">
               <CountUp end={7} duration={2} enableScrollSpy scrollSpyOnce />
             </p>
-            <span>Recommendations</span>
+            <span className="block text-sm lg:text-base break-words">Recommendations</span>
           </li>
-          <li className="md:border-r md:border-slate-200 py-5 px-3 basis-1/2 md:basis-1/4">
+          <li className="md:border-r md:border-slate-200 py-5 px-2">
             <p className="text-4xl md:text-5xl lg:text-6xl font-medium leading-snug text-slate-300">
               <CountUp end={10} duration={2} enableScrollSpy scrollSpyOnce />+
             </p>
-            <span>Projects Completed</span>
+            <span className="block text-sm lg:text-base break-words">Projects Completed</span>
           </li>
-          <li className="py-5 px-3 basis-1/2 md:basis-1/4">
+          <li className="py-5 px-2">
             <p className="text-4xl md:text-5xl lg:text-6xl font-medium leading-snug text-slate-300">
               <CountUp end={5} duration={2} enableScrollSpy scrollSpyOnce />
             </p>
-            <span>achievements</span>
+            <span className="block text-sm lg:text-base break-words">achievements</span>
           </li>
         </ul>
       </div>
